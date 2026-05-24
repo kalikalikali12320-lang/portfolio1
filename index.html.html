@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>مصطفى | Portfolio</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      scroll-behavior:smooth;
+    }
+
+    body{
+      background:#0a0f14;
+      color:white;
+      font-family:Arial;
+      overflow-x:hidden;
+    }
+
+    ::selection{
+      background:#00ff99;
+      color:black;
+    }
+
+    nav{
+      width:100%;
+      padding:20px 10%;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      position:fixed;
+      top:0;
+      background:rgba(0,0,0,0.4);
+      backdrop-filter:blur(10px);
+      z-index:999;
+    }
+
+    nav h2{
+      color:#00ff99;
+      letter-spacing:2px;
+    }
+
+    nav ul{
+      display:flex;
+      gap:25px;
+      list-style:none;
+    }
+
+    nav a{
+      text-decoration:none;
+      color:white;
+      transition:0.3s;
+    }
+
+    nav a:hover{
+      color:#00ff99;
+    }
+
+    .hero{
+      min-height:100vh;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      text-align:center;
+      padding:100px 20px;
+      position:relative;
+    }
+
+    .hero::before{
+      content:"";
+      position:absolute;
+      width:500px;
+      height:500px;
+      background:#00ff99;
+      filter:blur(180px);
+      opacity:0.1;
+      border-radius:50%;
+    }
+
+    .hero-content{
+      position:relative;
+      z-index:2;
+    }
+
+    .hero h1{
+      font-size:75px;
+      color:#00ff99;
+      margin-bottom:15px;
+    }
+
+    .typing{
+      font-size:28px;
+      margin-bottom:20px;
+      color:#ccc;
+    }
+
+    .hero p{
+      max-width:700px;
+      line-height:1.8;
+      margin:auto;
+      opacity:0.8;
+    }
+
+    .buttons{
+      margin-top:35px;
+      display:flex;
+      justify-content:center;
+      gap:15px;
+      flex-wrap:wrap;
+    }
+
+    .btn{
+      padding:14px 28px;
+      border:none;
+      border-radius:12px;
+      cursor:pointer;
+      font-size:16px;
+      transition:0.3s;
+      text-decoration:none;
+    }
+
+    .primary{
+      background:#00ff99;
+      color:black;
+      font-weight:bold;
+    }
+
+    .primary:hover{
+      transform:translateY(-5px);
+    }
+
+    .secondary{
+      border:1px solid #00ff99;
+      color:#00ff99;
+    }
+
+    .secondary:hover{
+      background:#00ff99;
+      color:black;
+    }
+
+    section{
+      padding:100px 10%;
+    }
+
+    .title{
+      font-size:40px;
+      margin-bottom:50px;
+      color:#00ff99;
+      text-align:center;
+    }
+
+    .skills{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+      gap:25px;
+    }
+
+    .card{
+      background:#111821;
+      padding:30px;
+      border-radius:20px;
+      transition:0.3s;
+      border:1px solid transparent;
+    }
+
+    .card:hover{
+      transform:translateY(-10px);
+      border-color:#00ff99;
+    }
+
+    .card h3{
+      margin-bottom:15px;
+      color:#00ff99;
+    }
+
+    .projects{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+      gap:25px;
+    }
+
+    .project{
+      background:#111821;
+      border-radius:20px;
+      overflow:hidden;
+      transition:0.3s;
+    }
+
+    .project:hover{
+      transform:scale(1.03);
+    }
+
+    .project img{
+      width:100%;
+      height:220px;
+      object-fit:cover;
+    }
+
+    .project-content{
+      padding:20px;
+    }
+
+    .project-content h3{
+      color:#00ff99;
+      margin-bottom:10px;
+    }
+
+    .contact{
+      text-align:center;
+    }
+
+    .contact a{
+      display:inline-block;
+      margin:10px;
+      color:#00ff99;
+      text-decoration:none;
+      font-size:20px;
+    }
+
+    footer{
+      text-align:center;
+      padding:30px;
+      opacity:0.6;
+    }
+
+    @media(max-width:768px){
+
+      nav{
+        flex-direction:column;
+        gap:15px;
+      }
+
+      .hero h1{
+        font-size:50px;
+      }
+
+      .typing{
+        font-size:22px;
+      }
+
+    }
+  </style>
+</head>
+
+<body>
+
+  <nav>
+    <h2>Mustafa</h2>
+
+    <ul>
+      <li><a href="#home">الرئيسية</a></li>
+      <li><a href="#skills">المهارات</a></li>
+      <li><a href="#projects">المشاريع</a></li>
+      <li><a href="#contact">التواصل</a></li>
+    </ul>
+  </nav>
+
+  <section class="hero" id="home">
+
+    <div class="hero-content">
+
+      <h1>مصطفى</h1>
+
+      <div class="typing">
+        Cybersecurity & Web Developer
+      </div>
+
+      <p>
+        مطور ويب ومهتم بالأمن السيبراني وصناعة الأدوات البرمجية الحديثة
+        أحب بناء واجهات احترافية وتجارب استخدام قوية مع اهتمام بالتفاصيل
+      </p>
+
+      <div class="buttons">
+
+        <a href="#" class="btn primary">
+          تحميل CV
+        </a>
+
+        <a href="#contact" class="btn secondary">
+          تواصل وياي
+        </a>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <section id="skills">
+
+    <h2 class="title">
+      المهارات
+    </h2>
+
+    <div class="skills">
+
+      <div class="card">
+        <h3>HTML & CSS</h3>
+        <p>
+          تصميم واجهات حديثة ومتجاوبة لكل الأجهزة
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>JavaScript</h3>
+        <p>
+          إضافة تفاعلات وتأثيرات ديناميكية للمواقع
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>Python</h3>
+        <p>
+          برمجة أدوات وبوتات وتطبيقات مختلفة
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>Cybersecurity</h3>
+        <p>
+          فهم أساسيات الأمن السيبراني واختبار الاختراق
+        </p>
+      </div>
+
+    </div>
+
+  </section>
+
+  <section id="projects">
+
+    <h2 class="title">
+      المشاريع
+    </h2>
+
+    <div class="projects">
+
+      <div class="project">
+
+        <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?q=80&w=1200&auto=format&fit=crop" />
+
+        <div class="project-content">
+
+          <h3>Cyber Tool</h3>
+
+          <p>
+            أداة برمجية لفحص وتحليل بعض المعلومات الأمنية
+          </p>
+
+        </div>
+
+      </div>
+
+      <div class="project">
+
+        <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?q=80&w=1200&auto=format&fit=crop" />
+
+        <div class="project-content">
+
+          <h3>Portfolio Website</h3>
+
+          <p>
+            تصميم موقع شخصي احترافي متجاوب لجميع الأجهزة
+          </p>
+
+        </div>
+
+      </div>
+
+      <div class="project">
+
+        <img src="https://images.unsplash.com/photo-1555949963-aa79dcee981c?q=80&w=1200&auto=format&fit=crop" />
+
+        <div class="project-content">
+
+          <h3>Telegram Bot</h3>
+
+          <p>
+            بوت تليجرام باستخدام Python و API
+          </p>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <section id="contact" class="contact">
+
+    <h2 class="title">
+      تواصل وياي
+    </h2>
+
+    <h2 class="#">telegram: mx_12320</h2>
+    <a href="#">tel:+9647709001081</a>
+    <a href="#">WhatsApp: http://wa.me/9647709001081</a>
+
+  </section>
+
+  <footer>
+    © 2026 Mustafa Portfolio
+  </footer>
+
+</body>
+
+</html>
